@@ -1,0 +1,1 @@
+{"job": {"kind": "data", "arch": "qcnn_quadfilter", "K": 20, "seed": 2, "N": 500}, "n_params": 13616, "ratio": 0.8787561832923627, "train_ratio": 0.9981328338493797, "time_s": 187.31868386268616}

@@ -1,0 +1,1 @@
+{"job": {"kind": "data", "arch": "classical", "K": 8, "seed": 2, "N": 2000}, "n_params": 2664, "ratio": 0.8876125392989933, "train_ratio": 0.9555067423146386, "time_s": 48.89497375488281}

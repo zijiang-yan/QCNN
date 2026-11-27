@@ -1,0 +1,13 @@
+# regenerable artifacts (python run_experiments.py prep / train)
+data/
+models/
+*.pt
+
+# local presentation material
+slides/
+README.md.pdf
+
+# logs and caches
+*.log
+__pycache__/
+*.pyc

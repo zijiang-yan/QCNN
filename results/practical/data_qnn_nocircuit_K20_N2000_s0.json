@@ -1,0 +1,1 @@
+{"job": {"kind": "data", "arch": "qnn_nocircuit", "K": 20, "seed": 0, "N": 2000}, "n_params": 2948, "ratio": 0.8895530773113686, "train_ratio": 0.9298511868227447, "time_s": 156.11561727523804}
